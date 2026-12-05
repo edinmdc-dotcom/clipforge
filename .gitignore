@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.env
+out/
+work/
+.pytest_cache/
+remotion/node_modules/
+remotion/out/
+assets/models/*.tflite
+samples/*.mp4
+samples/*.webm
+samples/src/

@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clipforge"
+version = "0.1.0"
+description = "Turn long horizontal videos into short vertical clips (TikTok / Reels / Shorts)."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "anthropic>=2.0",
+  "faster-whisper>=1.1",
+  "yt-dlp>=2025.1.1",
+  "python-dotenv>=1.0",
+  "opencv-python-headless>=4.9",
+  "numpy>=1.26",
+  "mediapipe>=0.10.14",
+  "pydantic>=2.6",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+clipforge = "clipforge.cli:main"
+
+[tool.setuptools]
+packages = ["clipforge"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
