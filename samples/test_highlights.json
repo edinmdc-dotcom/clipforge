@@ -1,0 +1,20 @@
+{
+  "_note": "Hand-written stand-in for Claude's output, used to test cutting/rendering without an API key. Timestamps are deliberately imprecise; B overlaps A and E is too short, so both must be dropped.",
+  "highlights": [
+    {"start": 16.0, "end": 48.0, "title": "You check your phone 96 times a day", "hook": "Here is the number that changed my life.", "score": 9,
+     "reason": "Concrete shocking statistic as the opening line, then a personal experiment that resolves it.",
+     "description": "The average person checks their phone every 10 minutes. Here's what that costs your brain.",
+     "hashtags": ["#focus", "#productivity", "#deepwork", "#phoneaddiction"], "emphasis_words": ["96", "23", "minutes", "experiment", "distance"]},
+    {"start": 39.0, "end": 68.4, "title": "My 30-day phone experiment", "hook": "I ran a simple experiment.", "score": 7,
+     "reason": "Clear story arc.", "description": "30 days, phone in another room.", "hashtags": ["#focus"], "emphasis_words": ["30"]},
+    {"start": 59.5, "end": 90.0, "title": "Protect your first 3 hours", "hook": "By the end of the month, I had written more than in the previous six months combined.", "score": 8,
+     "reason": "Bold result up front, then an actionable rule with a memorable closing line.",
+     "description": "Your most important meeting every day is with your future self.",
+     "hashtags": ["#productivity", "#morningroutine", "#focus"], "emphasis_words": ["six", "sale", "rule", "three", "client", "future"]},
+    {"start": 102.0, "end": 134.5, "title": "25 minutes beats a whole day", "hook": "25 minutes of real focus beats a whole day of half attention.", "score": 8,
+     "reason": "Quotable opener, counter-intuitive boredom insight, ends on a direct challenge to the viewer.",
+     "description": "Small is not weak. Small is how habits start.",
+     "hashtags": ["#habits", "#focus", "#boredom", "#challenge"], "emphasis_words": ["25", "small", "boredom", "doorway", "challenge", "promise"]},
+    {"start": 121.6, "end": 139.0, "title": "Outro", "hook": "That is all", "score": 6, "reason": "too short", "description": "", "hashtags": [], "emphasis_words": []}
+  ]
+}
